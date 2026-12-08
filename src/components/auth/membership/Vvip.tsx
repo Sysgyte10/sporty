@@ -1,3 +1,4 @@
+import { CurrencySelection } from "@src/common";
 import { CustomButton, CustomText } from "@src/components/shared";
 import {
   monthlyMembership,
@@ -32,58 +33,63 @@ export const VVIP: React.FC<IVVIPprops> = ({ selectedType, onActionPress }) => {
               borderRadius: moderateScale(10),
               paddingHorizontal: moderateScale(25),
               height: "60%",
-            }}>
+            }}
+          >
             <View
               style={{
                 gap: moderateScale(15),
-              }}>
-              <CustomText size={12} white type='regular'>
+              }}
+            >
+              <CustomText size={12} white type="regular">
                 {item?.title}
               </CustomText>
+              <CurrencySelection />
               <View style={styles.priceContainer}>
-                <CustomText size={14} white type='semi-bold'>
+                <CustomText size={14} white type="semi-bold">
                   N
                 </CustomText>
                 <CustomText
                   size={30}
                   white
-                  type='medium'
+                  type="medium"
                   style={{
                     marginBottom: moderateScale(-10),
-                  }}>
+                  }}
+                >
                   {item?.price}
                 </CustomText>
-                <CustomText type='semi-bold' size={20} lightGrey>
+                <CustomText type="semi-bold" size={20} lightGrey>
                   /week
                 </CustomText>
               </View>
-              <CustomText type='regular' size={12} lightGrey>
+              <CustomText type="regular" size={12} lightGrey>
                 Pricing clear benefits you will enjoy
               </CustomText>
               <CustomButton
-                title='Subscribe weekly'
-                buttonType='Outline'
+                title="Subscribe weekly"
+                buttonType="Outline"
                 lightGrey
                 textWhite
-                textType='semi-bold'
+                textType="semi-bold"
                 textSize={12}
                 onPress={() => onActionPress()}
                 btnStyle={styles.btn}
               />
               <CustomText
-                type='regular'
+                type="regular"
                 size={13}
                 white
                 style={{
                   marginBottom: moderateScale(7),
-                }}>
+                }}
+              >
                 What's included:
               </CustomText>
 
               <View>
                 {item?.whatsIncluded &&
                   item?.whatsIncluded.map((i, index) => (
-                    <CustomText type='regular' size={16} lightGrey key={index}>
+                    <CustomText type="regular" size={16} lightGrey key={index}>
                       {i}
                     </CustomText>
                   ))}
@@ -106,58 +112,62 @@ export const VVIP: React.FC<IVVIPprops> = ({ selectedType, onActionPress }) => {
               borderRadius: moderateScale(10),
               paddingHorizontal: moderateScale(25),
               height: "60%",
-            }}>
+            }}
+          >
             <View
               style={{
                 gap: moderateScale(15),
-              }}>
-              <CustomText size={12} white type='regular'>
+              }}
+            >
+              <CustomText size={12} white type="regular">
                 {item?.title}
               </CustomText>
               <View style={styles.priceContainer}>
-                <CustomText size={14} white type='semi-bold'>
+                <CustomText size={14} white type="semi-bold">
                   N
                 </CustomText>
                 <CustomText
                   size={30}
                   white
-                  type='medium'
+                  type="medium"
                   style={{
                     marginBottom: moderateScale(-10),
-                  }}>
+                  }}
+                >
                   {item?.price}
                 </CustomText>
-                <CustomText type='semi-bold' size={20} lightGrey>
+                <CustomText type="semi-bold" size={20} lightGrey>
                   /mon
                 </CustomText>
               </View>
-              <CustomText type='regular' size={12} lightGrey>
+              <CustomText type="regular" size={12} lightGrey>
                 Pricing clear benefits you will enjoy
               </CustomText>
               <CustomButton
-                title='Subscribe monthly'
-                buttonType='Outline'
+                title="Subscribe monthly"
+                buttonType="Outline"
                 lightGrey
                 textWhite
-                textType='semi-bold'
+                textType="semi-bold"
                 textSize={12}
                 onPress={() => onActionPress()}
                 btnStyle={styles.btn}
               />
               <CustomText
-                type='regular'
+                type="regular"
                 size={13}
                 white
                 style={{
                   marginBottom: moderateScale(7),
-                }}>
+                }}
+              >
                 What's included:
               </CustomText>
 
               <View>
                 {item?.whatsIncluded &&
                   item?.whatsIncluded.map((i, index) => (
-                    <CustomText type='regular' size={14} lightGrey key={index}>
+                    <CustomText type="regular" size={14} lightGrey key={index}>
                       {i}
                     </CustomText>
                   ))}
@@ -180,58 +190,62 @@ export const VVIP: React.FC<IVVIPprops> = ({ selectedType, onActionPress }) => {
               borderRadius: moderateScale(10),
               paddingHorizontal: moderateScale(25),
               height: "60%",
-            }}>
+            }}
+          >
             <View
               style={{
                 gap: moderateScale(15),
-              }}>
-              <CustomText size={12} white type='regular'>
+              }}
+            >
+              <CustomText size={12} white type="regular">
                 {item?.title}
               </CustomText>
               <View style={styles.priceContainer}>
-                <CustomText size={14} white type='semi-bold'>
+                <CustomText size={14} white type="semi-bold">
                   N
                 </CustomText>
                 <CustomText
                   size={30}
                   white
-                  type='medium'
+                  type="medium"
                   style={{
                     marginBottom: moderateScale(-10),
-                  }}>
+                  }}
+                >
                   {item?.price}
                 </CustomText>
-                <CustomText type='semi-bold' size={20} lightGrey>
+                <CustomText type="semi-bold" size={20} lightGrey>
                   /yr
                 </CustomText>
               </View>
-              <CustomText type='regular' size={12} lightGrey>
+              <CustomText type="regular" size={12} lightGrey>
                 Pricing clear benefits you will enjoy
               </CustomText>
               <CustomButton
-                title='Subscribe yearly'
-                buttonType='Outline'
+                title="Subscribe yearly"
+                buttonType="Outline"
                 lightGrey
                 textWhite
-                textType='semi-bold'
+                textType="semi-bold"
                 textSize={12}
                 onPress={() => onActionPress()}
                 btnStyle={styles.btn}
               />
               <CustomText
-                type='regular'
+                type="regular"
                 size={13}
                 white
                 style={{
                   marginBottom: moderateScale(7),
-                }}>
+                }}
+              >
                 What's included:
               </CustomText>
 
               <View>
                 {item?.whatsIncluded &&
                   item?.whatsIncluded.map((i, index) => (
-                    <CustomText type='regular' size={14} lightGrey key={index}>
+                    <CustomText type="regular" size={14} lightGrey key={index}>
                       {i}
                     </CustomText>
                   ))}

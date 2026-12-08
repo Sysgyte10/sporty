@@ -36,7 +36,7 @@ const currencySelections = [
 export const CurrencySelection: React.FC<{}> = () => {
   const [opened, setOpened] = useState<boolean>(false);
   const [selectedCurr, setSelectedCurr] = useState<string>(
-    currencySelections[0].currency
+    currencySelections[0].currency,
   );
   return (
     <View
@@ -46,13 +46,15 @@ export const CurrencySelection: React.FC<{}> = () => {
         zIndex: 10,
         position: "absolute",
         right: 0,
-      }}>
+      }}
+    >
       <TouchableOpacity
         style={styles.container}
         onPress={() => {
           setOpened(!opened);
-        }}>
-        <CustomText type='regular' size={12} white>
+        }}
+      >
+        <CustomText type="regular" size={12} white>
           {selectedCurr}
         </CustomText>
         <MaterialIcons
@@ -72,11 +74,12 @@ export const CurrencySelection: React.FC<{}> = () => {
                   onPress={() => {
                     setSelectedCurr(item.currency);
                     setOpened(!opened);
-                  }}>
-                  <CustomText type='regular' size={13} black>
+                  }}
+                >
+                  <CustomText type="regular" size={13} black>
                     {item?.currency}
                   </CustomText>
-                  <CustomText type='bold' size={14} black>
+                  <CustomText type="bold" size={14} black>
                     {item?.value}
                   </CustomText>
                 </TouchableOpacity>

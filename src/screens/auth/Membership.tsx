@@ -27,11 +27,11 @@ export const Membership = ({
           setGoToPredictions(false);
           setIsAuthenticated(true);
         }}
-        title='Membership'
+        title="Membership"
       />
       <FormHeader
-        title='Membership'
-        description='Please choose any membership of your choice'
+        title="Membership"
+        description="Please choose any membership of your choice"
       />
       <ButtonLineList
         data={["Guest", "Member"]}
@@ -43,7 +43,8 @@ export const Membership = ({
         <View
           style={{
             paddingVertical: moderateScale(10),
-          }}>
+          }}
+        >
           <ButtonList
             data={["Weekly", "Monthly", "Yearly"]}
             onButtonPress={(item) => setSelectedPlan(item)}

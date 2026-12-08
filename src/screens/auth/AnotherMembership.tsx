@@ -35,17 +35,17 @@ export const AnotherMembership = ({
   return (
     <AppWrapper safeArea bgColor={colors.black}>
       <AppNavigationHeader
-        title='Back'
+        title="Back"
         onPressActionBtn={() => navigation.goBack()}
       />
       <ScrollContainer style={styles.container}>
         <FormHeader
-          title='Membership'
-          description='Please choose any membership of your choice'
+          title="Membership"
+          description="Please choose any membership of your choice"
         />
 
         <View>
-          <CustomText type='medium' size={14} white>
+          <CustomText type="medium" size={14} white>
             Enjoy exclusive benefits:
           </CustomText>
           <View style={styles.mainItemContainer}>
@@ -60,7 +60,7 @@ export const AnotherMembership = ({
                       backgroundColor: colors.lightGrey,
                     }}
                   />
-                  <CustomText type='regular' size={12} lightGrey>
+                  <CustomText type="regular" size={12} lightGrey>
                     {_}
                   </CustomText>
                 </View>
@@ -82,49 +82,52 @@ export const AnotherMembership = ({
                 end={{ x: 0, y: 2 }}
                 style={{
                   width: "100%",
-                  paddingVertical: moderateScale(20),
+                  paddingVertical: moderateScale(26),
                   borderRadius: moderateScale(10),
                   paddingHorizontal: moderateScale(25),
-                }}>
+                }}
+              >
                 <View style={{ gap: moderateScale(15) }}>
                   <View
                     style={{
                       flexDirection: "row",
                       alignItems: "flex-start",
                       justifyContent: "space-between",
-                    }}>
-                    <CustomText size={12} white type='regular'>
+                    }}
+                  >
+                    <CustomText size={12} white type="regular">
                       {item?.title}
                     </CustomText>
                     <CurrencySelection />
                   </View>
 
                   <View style={styles.priceContainer}>
-                    <CustomText size={14} white type='semi-bold'>
+                    <CustomText size={14} white type="semi-bold">
                       N
                     </CustomText>
                     <CustomText
                       size={30}
                       white
-                      type='medium'
-                      style={{ marginBottom: moderateScale(-10) }}>
+                      type="medium"
+                      style={{ marginBottom: moderateScale(-10) }}
+                    >
                       {item?.price}
                     </CustomText>
-                    <CustomText type='semi-bold' size={20} lightGrey>
+                    <CustomText type="semi-bold" size={20} lightGrey>
                       /week
                     </CustomText>
                   </View>
 
-                  <CustomText type='regular' size={12} lightGrey>
+                  <CustomText type="regular" size={12} lightGrey>
                     Pricing clear benefits you will enjoy
                   </CustomText>
 
                   <CustomButton
-                    title='Subscribe weekly'
-                    buttonType='Outline'
+                    title="Subscribe weekly"
+                    buttonType="Outline"
                     lightGrey
                     textWhite
-                    textType='semi-bold'
+                    textType="semi-bold"
                     textSize={12}
                     onPress={() =>
                       navigation.navigate(authScreenNames.PREDICTION_SERVICES)
@@ -133,10 +136,11 @@ export const AnotherMembership = ({
                   />
 
                   <CustomText
-                    type='regular'
+                    type="regular"
                     size={13}
                     white
-                    style={{ marginBottom: moderateScale(7) }}>
+                    style={{ marginBottom: moderateScale(7) }}
+                  >
                     What's included:
                   </CustomText>
 
